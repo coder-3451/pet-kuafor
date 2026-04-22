@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pati Kuaför | Profesyonel Pet Bakım</title>
+    
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fcfcfc;
+        }
+        .navbar {
+            box-shadow: 0 2px 4px rgba(0,0,0,.1);
+        }
+        .navbar-brand {
+            font-weight: bold;
+            color: #e84393 !important; /* Tatlı bir pembe tonu */
+        }
+        .hero-section {
+            background: linear-gradient(to right, #ffeaa7, #fab1a0);
+            padding: 100px 0;
+            text-align: center;
+        }
+        .hero-title {
+            font-weight: 700;
+            color: #2d3436;
+        }
+        .service-card {
+            transition: transform 0.3s;
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,.1);
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        .service-icon {
+            font-size: 3rem;
+            color: #0984e3;
+            margin-bottom: 15px;
+        }
+        .gallery-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            transition: transform 0.3s;
+        }
+        .gallery-img:hover {
+            transform: scale(1.05);
+        }
+        footer {
+            background-color: #2d3436;
+            color: white;
+        }
+        .testimonial-name {
+    font-weight: 800 !important; /* İsimleri kalın yaptık */
+    color: #2d3436 !important;   /* Rengi koyulaştırdık */
+    font-size: 1.1rem;           /* Boyutu büyüttük */
+    opacity: 1 !important;       /* Silikliği kaldırdık */
+}
+.card-text {
+    font-style: italic;
+    color: #636e72;
+}
+.star-rating {
+    color: #fdcb6e; /* Daha canlı bir altın sarısı */
+    font-size: 1.2rem;
+}
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fas fa-paw"></i> Happy Pati Pet Kuaför Shop
+</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item active"><a class="nav-link" href="#">Ana Sayfa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#hizmetler">Hizmetlerimiz</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#iletisim">İletişim</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#yorumlar">Yorumlar</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="container">
+            <h1 class="hero-title">Küçük Dostlarınız İçin En İyi Bakım</h1>
+            <p class="lead mt-3">Köpek ve kedileriniz için stressiz, sevgi dolu ve profesyonel kuaför hizmeti sunuyoruz.</p>
+<button type="button" class="btn btn-danger btn-lg mt-3" data-toggle="modal" data-target="#randevuModal">
+    <i class="fas fa-calendar-check"></i> Hemen Randevu Al
+</button>        </div>
+    </header>
+
+    <section id="hizmetler" class="container mt-5 pt-5">
+        <h2 class="text-center mb-5 font-weight-bold">Hizmetlerimiz</h2>
+        <div class="row text-center">
+            <div class="col-md-4 mb-4">
+                <div class="card service-card p-4 h-100">
+                    <div class="card-body">
+                        <i class="fas fa-bath service-icon"></i>
+                        <h4 class="card-title">Yıkama & Kurutma</h4>
+                        <p class="card-text">Dostlarımızın cilt yapısına uygun organik şampuanlarla derinlemesine temizlik ve fön.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card service-card p-4 h-100">
+                    <div class="card-body">
+                        <i class="fas fa-cut service-icon"></i>
+                        <h4 class="card-title">Makine & Makas Tıraşı</h4>
+                        <p class="card-text">Irk standartlarına uygun veya sizin isteğinize göre şekillendirici profesyonel kesim.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card service-card p-4 h-100">
+                    <div class="card-body">
+                        <i class="fas fa-hand-holding-heart service-icon"></i>
+                        <h4 class="card-title">Genel Bakım</h4>
+                        <p class="card-text">Tırnak kesimi, kulak temizliği ve göz çevresi bakımı gibi detaylı hijyen işlemleri.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeri" class="container mt-5 pt-5">
+        <h2 class="text-center mb-5 font-weight-bold">Mutlu Patiler</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=600&q=80" alt="Mutlu Köpek" class="gallery-img shadow">
+            </div>
+            <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=600&q=80" alt="Temiz Kedi" class="gallery-img shadow">
+            </div>
+            <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=600&q=80" alt="Köpek Tıraşı" class="gallery-img shadow">
+            </div>
+            <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=600&q=80" alt="Yıkanan Köpek" class="gallery-img shadow">
+            </div>
+            <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1527526029430-319f10814151?auto=format&fit=crop&w=600&q=80" alt="Tatlı Köpek" class="gallery-img shadow">
+            </div>
+            <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e?auto=format&fit=crop&w=600&q=80" alt="Kedi Bakımı" class="gallery-img shadow">
+            </div>
+        </div>
+    </section>
+<div class="modal fade" id="randevuModal" tabindex="-1" role="dialog" aria-labelledby="randevuModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="border-radius: 15px; border: none; overflow: hidden;">
+                <div class="modal-header bg-danger text-white">
+                    <h5 class="modal-title font-weight-bold" id="randevuModalLabel">
+                        <i class="fas fa-paw"></i> Bize Ulaşın
+                    </h5>
+                    <button type="button" class="close text-white" data-dismiss="modal" aria-label="Kapat">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-left p-4">
+                    <p class="text-muted mb-4">Küçük dostunuzun randevusunu oluşturmak için aşağıdaki kanallardan bizimle iletişime geçebilirsiniz.</p>
+                    
+                    <ul class="list-unstyled">
+                        <li class="mb-4">
+                            <i class="fas fa-phone-alt text-danger fa-lg mr-3"></i> 
+                            <span class="font-weight-bold">Telefon:</span> 
+                            <a href="tel:+905079496177" class="text-dark stretched-link text-decoration-none">+90 555 123 45 67</a>
+                        </li>
+
+                        <li>
+                            <i class="fas fa-map-marker-alt text-primary fa-lg mr-3"></i> 
+                            <span class="font-weight-bold">Adres:</span> 
+                            <span class="text-muted">Fındıklı, Hancıoğlu Cd. No:64/B, 34854 Maltepe/İstanbul</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+<section id="yorumlar" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 font-weight-bold">Gerçek Müşteri Yorumları</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <div class="star-rating mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="card-text">"Can dostumuzu güvenle emanet ettiğimiz tek yer. Hem tıraş kalitesi hem de yaklaşımları harika!"</p>
+                        <div class="testimonial-name mt-3 border-top pt-2">Ayşe Yılmaz</div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <div class="star-rating mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="card-text">"Google yorumlarına bakarak gelmiştim, gerçekten çok temiz ve ilgili bir işletme. Teşekkürler."</p>
+                        <div class="testimonial-name mt-3 border-top pt-2">Mehmet Demir</div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <div class="star-rating mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="card-text">"Kedimiz çok huysuz olmasına rağmen sabırla ve sevgiyle ilgilendiler. Kesinlikle tavsiye ederim."</p>
+                        <div class="testimonial-name mt-3 border-top pt-2">Selin Kaya</div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <div class="star-rating mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="card-text">"İşletme sahibi çok nazik, dükkan tertemiz. Tıraş sonrası köpeğim hiç stresli değildi."</p>
+                        <div class="testimonial-name mt-3 border-top pt-2">Caner Özkan</div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <div class="star-rating mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="card-text">"Fiyatlar makul, hizmet kalitesi beklentimin çok üzerinde. Herkese öneririm."</p>
+                        <div class="testimonial-name mt-3 border-top pt-2">Merve Aydın</div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <div class="star-rating mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="card-text">"Randevu saatinde hemen aldılar, hiç bekletmediler. Profesyonel bir ekip."</p>
+                        <div class="testimonial-name mt-3 border-top pt-2">Hakan Tekin</div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="https://share.google/87fhUIilIZijGYkps" target="_blank" class="btn btn-primary px-5 py-3 shadow">
+                    <i class="fab fa-google"></i> Tüm Google Yorumlarını Oku
+                </a>
+            </div>
+        </div>
+    </section>
+
+ <section id="harita" class="w-100">
+    <div class="container-fluid p-0">
+        <div class="text-center py-3 bg-white">
+            <a href="https://www.google.com/maps/search/?api=1&query=Happy Pati Pet Kuaför Shop+Maltepe" target="_blank" class="text-primary font-weight-bold">
+                <i class="fas fa-external-link-alt"></i> Haritayı Google Uygulamasında Aç
+            </a>
+        </div>
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3008.312386401083!2d28.9856!3d41.065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab656d09d410d%3A0x8419edaff4cd97e3!2zw5Z6ZWwgUGV0IEt1YWbDtnI!5e0!3m2!1str!2str!4v1713820000000!5m2!1str!2str" 
+            width="100%" 
+            height="450" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</section>
+    <footer id="iletisim" class="mt-5 py-5">
+        <div class="container">
+            <div class="row text-center text-md-left">
+                <div class="col-md-4 mb-3">
+                    <h5 class="text-warning"><i class="fas fa-paw"></i> Pati Kuaför</h5>
+                    <p>Evcil hayvanlarınızın konforu ve sağlığı için buradayız. Onları çok seviyoruz!</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5 class="text-warning">İletişim Bilgileri</h5>
+                    <p><i class="fas fa-map-marker-alt"></i> Fındıklı, Hancıoğlu Cd. No:64/B, 34854 Maltepe/İstanbul</p>
+                    <p><i class="fas fa-phone"></i> 0 507 949 61 77</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5 class="text-warning">Çalışma Saatleri</h5>
+                    <p>Pazartesi - Pazar: 10:00 - 20:00</p>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <div class="text-center">
+                <small>&copy; 2026  Happy Pati Pet Kuaför Shop.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    
+    <script>
+        $(document).ready(function(){
+            $("a.nav-link, a.btn").on('click', function(event) {
+                if (this.hash !== "") {
+                    event.preventDefault();
+                    var hash = this.hash;
+                    $('html, body').animate({
+                        scrollTop: $(hash).offset().top - 70
+                    }, 800, function(){
+                        window.location.hash = hash;
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
